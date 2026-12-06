@@ -6,6 +6,6 @@ How global-law watches every country's sources: [global-law WATCHING.md](https:/
 
 | Source | What is read | Folders | How often | Last read | State |
 | --- | --- | --- | --- | --- | --- |
-| [Murmansk Oblast: Official Internet Portal of Legal Information (region51)](http://publication.pravo.gov.ru/documents/block/region51) | every page of the subject's law-type documents (metadata API), each check | `zakony-<year>/` | daily | 2026-12-05 05:57 UTC | watched |
+| [Murmansk Oblast: Official Internet Portal of Legal Information (region51)](http://publication.pravo.gov.ru/documents/block/region51) | every page of the subject's law-type documents (metadata API), each check | `zakony-<year>/` | daily | 2026-12-06 05:52 UTC | watched |
 
 Sources are read within their robots.txt and terms, with pauses between requests.
