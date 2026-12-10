@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:11:03Z",
+ "generated": "2026-12-10T01:06:51Z",
  "latest": {
   "pravo-murmansk|russia/murmansk/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 941,
     "source_in_scope": 941
    },
-   "check_id": "ru-pravo-murmansk-20261209T153854Z",
+   "check_id": "ru-pravo-murmansk-20261210T002937Z",
    "commits": null,
    "corpus": "russia/murmansk/acts",
    "error": null,
-   "finished": "2026-12-09T15:39:22Z",
+   "finished": "2026-12-10T00:30:13Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region51: 941 law-type documents listed (every page read); 941 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "941 law-type documents in block region51; newest published 2026-11-09",
    "source": "pravo-murmansk",
-   "started": "2026-12-09T15:38:54Z",
+   "started": "2026-12-10T00:29:37Z",
    "unexplained": 0,
    "update": {
     "parts": []
