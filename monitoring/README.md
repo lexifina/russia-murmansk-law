@@ -4,18 +4,26 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Murmansk Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-10 00:30 UTC, Murmansk Oblast: Official Internet Portal of Legal Information (region51): 8 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-11 15:05 UTC, Murmansk Oblast: Official Internet Portal of Legal Information (region51): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Murmansk Oblast: Official Internet Portal of Legal Information (region51)](http://publication.pravo.gov.ru/documents/block/region51) | `zakony-<year>/` | daily | 2026-12-10 00:30 UTC | no change | watched |
+| [Murmansk Oblast: Official Internet Portal of Legal Information (region51)](http://publication.pravo.gov.ru/documents/block/region51) | `zakony-<year>/` | daily | 2026-12-10 00:30 UTC | the check failed | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-11 15:05](checks/2026-12.md#ru-pravo-murmansk-20261211t150513z) | pravo-murmansk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 14:05](checks/2026-12.md#ru-pravo-murmansk-20261211t140520z) | pravo-murmansk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 13:05](checks/2026-12.md#ru-pravo-murmansk-20261211t130534z) | pravo-murmansk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 12:05](checks/2026-12.md#ru-pravo-murmansk-20261211t120518z) | pravo-murmansk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 11:20](checks/2026-12.md#ru-pravo-murmansk-20261211t112007z) | pravo-murmansk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 10:05](checks/2026-12.md#ru-pravo-murmansk-20261211t100513z) | pravo-murmansk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 09:05](checks/2026-12.md#ru-pravo-murmansk-20261211t090515z) | pravo-murmansk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 05:12](checks/2026-12.md#ru-pravo-murmansk-20261211t051259z) | pravo-murmansk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-10 00:29](checks/2026-12.md#ru-pravo-murmansk-20261210t002937z) | pravo-murmansk | 8 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-09 15:38](checks/2026-12.md#ru-pravo-murmansk-20261209t153854z) | pravo-murmansk | 8 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-08 05:47](checks/2026-12.md#ru-pravo-murmansk-20261208t054708z) | pravo-murmansk | 8 | 0 | 0 | 0 | 0 (0) | no change | — |
