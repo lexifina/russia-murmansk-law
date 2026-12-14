@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-13T15:09:29Z",
+ "generated": "2026-12-14T15:10:43Z",
  "latest": {
   "pravo-murmansk|russia/murmansk/acts": {
-   "attempt": 5,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-murmansk-20261213T150519Z",
+   "check_id": "ru-pravo-murmansk-20261214T150558Z",
    "commits": null,
    "corpus": "russia/murmansk/acts",
    "error": "RuntimeError: russia-murmansk-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-13T15:05:20Z",
+   "finished": "2026-12-14T15:06:02Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-murmansk",
-   "started": "2026-12-13T15:05:19Z",
+   "started": "2026-12-14T15:05:58Z",
    "unexplained": 0,
    "verify": null
   }
