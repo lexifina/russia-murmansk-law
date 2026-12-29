@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Murmansk Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-26 21:10 UTC, Murmansk Oblast: Official Internet Portal of Legal Information (region51): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-29 15:05 UTC, Murmansk Oblast: Official Internet Portal of Legal Information (region51): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,14 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-29 15:05](checks/2026-12.md#ru-pravo-murmansk-20261229t150515z) | pravo-murmansk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 14:05](checks/2026-12.md#ru-pravo-murmansk-20261229t140521z) | pravo-murmansk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 13:05](checks/2026-12.md#ru-pravo-murmansk-20261229t130511z) | pravo-murmansk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 12:06](checks/2026-12.md#ru-pravo-murmansk-20261229t120625z) | pravo-murmansk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 11:05](checks/2026-12.md#ru-pravo-murmansk-20261229t110511z) | pravo-murmansk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 10:05](checks/2026-12.md#ru-pravo-murmansk-20261229t100509z) | pravo-murmansk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 08:05](checks/2026-12.md#ru-pravo-murmansk-20261229t080509z) | pravo-murmansk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 05:11](checks/2026-12.md#ru-pravo-murmansk-20261229t051128z) | pravo-murmansk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-26 21:10](checks/2026-12.md#ru-pravo-murmansk-20261226t211020z) | pravo-murmansk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-23 08:05](checks/2026-12.md#ru-pravo-murmansk-20261223t080545z) | pravo-murmansk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-23 05:11](checks/2026-12.md#ru-pravo-murmansk-20261223t051133z) | pravo-murmansk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -120,9 +128,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-02 05:43](checks/2026-12.md#ru-pravo-murmansk-20261202t054353z) | pravo-murmansk | 8 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-01 05:49](checks/2026-12.md#ru-pravo-murmansk-20261201t054924z) | pravo-murmansk | 8 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-30 05:40](checks/2026-11.md#ru-pravo-murmansk-20261130t054027z) | pravo-murmansk | 8 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-29 05:41](checks/2026-11.md#ru-pravo-murmansk-20261129t054114z) | pravo-murmansk | 8 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-28 05:46](checks/2026-11.md#ru-pravo-murmansk-20261128t054631z) | pravo-murmansk | 8 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-27 05:38](checks/2026-11.md#ru-pravo-murmansk-20261127t053849z) | pravo-murmansk | 8 | 0 | 0 | 0 | 0 (0) | no change | — |
 
 ## Check it yourself
 
